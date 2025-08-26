@@ -1,0 +1,29 @@
+{
+  "name": "mcp_client_typescript",
+  "version": "1.0.0",
+  "description": "Simple MCP Client Typescript ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "dev": "tsx index.ts",
+    "test": "tsx llm.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/anthropic": "^2.0.6",
+    "@ai-sdk/google": "^2.0.8",
+    "@ai-sdk/openai": "^2.0.20",
+    "@ai-sdk/openai-compatible": "^1.0.11",
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "ai": "^5.0.23",
+    "dotenv": "^17.2.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
